@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d1d">
+<title>A Christmas Wish from Hike Mumo</title>
+<style>
+:root{color-scheme:dark;--gold:#ffd36a;--red:#ef3d42;--green:#13a86b}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;overflow-x:hidden;background:radial-gradient(ellipse at 50% 34%,#1a3152 0,#0c1830 43%,#050914 100%);color:#fff;font-family:Georgia,'Times New Roman',serif;display:flex;justify-content:center;align-items:center;text-align:center;padding:34px 16px 48px}
+.scene{width:min(100%,760px);position:relative;isolation:isolate;padding:28px 14px 36px}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:-1}
+.flake{position:absolute;top:-12px;width:5px;height:5px;border-radius:50%;background:#fff;opacity:.8;box-shadow:0 0 8px #cbeaff;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(35px,110vh,0)}}
+.name{font:900 clamp(2rem,7vw,3.8rem)/1.1 system-ui,sans-serif;letter-spacing:.08em;background:linear-gradient(90deg,#25d6a0,#ffe27a,#ff5572,#61d5ff);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 5px 24px #0008;margin:0 0 12px}
+.wish{font-size:clamp(1.5rem,5vw,2.6rem);font-weight:bold;color:#ff5555;text-shadow:0 2px 0 #9b1e1e,0 0 18px #ffb05c;margin:8px 0}
+.advance{font-size:clamp(1.35rem,4.6vw,2.25rem);color:#f8d66d;text-shadow:0 0 12px #b96b20;margin:0 0 8px}
+.tree-wrap{height:clamp(300px,65vw,440px);max-height:440px;position:relative;margin:0 auto;width:min(100%,470px);display:flex;align-items:flex-end;justify-content:center;filter:drop-shadow(0 18px 22px #0009)}
+.tree{position:relative;width:0;height:0;border-left:clamp(110px,28vw,170px) solid transparent;border-right:clamp(110px,28vw,170px) solid transparent;border-bottom:clamp(265px,59vw,365px) solid #087a4d;filter:drop-shadow(0 0 20px #13b97955);animation:sway 5s ease-in-out infinite}
+.tree:before{content:"";position:absolute;left:calc(clamp(110px,28vw,170px)*-1);top:0;width:0;height:0;border-left:clamp(110px,28vw,170px) solid transparent;border-right:clamp(110px,28vw,170px) solid transparent;border-bottom:clamp(265px,59vw,365px) solid transparent;background:linear-gradient(115deg,#ffffff22,transparent 48%,#001d1433);pointer-events:none}
+@keyframes sway{0%,100%{transform:rotate(-1deg)}50%{transform:rotate(1deg)}}
+.trunk{position:absolute;bottom:-16px;left:50%;transform:translateX(-50%);width:48px;height:66px;background:linear-gradient(90deg,#63351b,#bd7740,#603017);border-radius:4px;z-index:-1}
+.star{position:absolute;z-index:3;top:-39px;left:50%;transform:translateX(-50%);font-size:clamp(45px,10vw,66px);color:#ffe17b;text-shadow:0 0 10px #fff2a0,0 0 28px #ffbf38;animation:twinkle 1.8s ease-in-out infinite alternate}
+@keyframes twinkle{to{filter:brightness(1.6);transform:translateX(-50%) scale(1.12)}}
+.garland{position:absolute;z-index:2;left:50%;width:clamp(180px,47vw,285px);height:70%;top:18%;transform:translateX(-50%);border-bottom:3px solid #ffd56a;border-radius:0 0 50% 50%;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.light{position:absolute;z-index:4;width:11px;height:11px;border-radius:50%;background:var(--c);box-shadow:0 0 7px 3px var(--c);animation:blink 1.2s infinite alternate}
+@keyframes blink{to{opacity:.38;filter:brightness(1.8)}}
+.ball{position:absolute;z-index:4;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff,#ffdf74 24%,#c52b25 70%);box-shadow:0 0 8px #ffcc55}
+.message{font-size:clamp(2.8rem,11vw,6rem);font-weight:bold;line-height:.95;margin:4px 0 0;background:linear-gradient(#fff2a3 4%,#ffc22e 35%,#c66a06 58%,#ffe98b 78%,#9e4a04);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 1px #542000) drop-shadow(0 0 18px #ffb52c88)}
+.sub{font-size:clamp(1.15rem,4vw,1.8rem);color:#fff1c2;text-shadow:0 2px 10px #000;margin:16px 0 22px}
+.ribbon{font-size:2.6rem;color:#f9c44f;text-shadow:0 0 12px #ffb52c}
+.note{font:14px system-ui,sans-serif;color:#c5d1e4;opacity:.8;margin-top:16px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<main class="scene">
+  <h1 class="name">HIKE MUMO</h1>
+  <p class="wish">Wishing You</p>
+  <p class="advance">In Advance</p>
+  <div class="tree-wrap" aria-label="A decorated Christmas tree with glowing lights">
+    <div class="star">★</div>
+    <div class="tree"><div class="trunk"></div></div>
+    <div class="garland"></div>
+    <div class="ribbon">✦</div>
+  </div>
+  <div class="message">Merry<br>Christmas</div>
+  <p class="sub">my friends!</p>
+  <div class="ribbon">❧ ✦ ❧</div>
+  <p class="note">May your season sparkle with joy, peace and love.</p>
+</main>
+<script>
+const snow=document.getElementById('snow');
+for(let i=0;i<85;i++){const f=document.createElement('i');f.className='flake';f.style.left=Math.random()*100+'%';f.style.animationDuration=(6+Math.random()*10)+'s';f.style.animationDelay=(-Math.random()*15)+'s';f.style.opacity=(.25+Math.random()*.75);f.style.transform='scale('+(0.5+Math.random()*1.2)+')';snow.appendChild(f)}
+const tree=document.querySelector('.tree-wrap');
+const colors=['#ff3b43','#ffd34f','#38d9ff','#f7f1d0','#f45bd4'];
+for(let i=0;i<34;i++){const e=document.createElement('i');e.className=i%3===0?'ball':'light';const y=10+(i%9)*9;const spread=(y/100)*78;const x=50+(Math.sin(i*2.4)*spread/2);e.style.left=x+'%';e.style.top=y+'%';if(e.classList.contains('light')){e.style.setProperty('--c',colors[i%colors.length]);e.style.animationDelay=(i%7)*.17+'s'}tree.appendChild(e)}
+</script>
+</body>
+</html>
